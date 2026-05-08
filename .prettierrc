@@ -1,0 +1,15 @@
+{
+    "arrowParens": "always",
+    "singleQuote": false,
+    "jsxSingleQuote": false,
+    "tabWidth": 4,
+    "trailingComma": "es5",
+    "semi": true,
+    "proseWrap": "always",
+    "printWidth": 120,
+    "useTabs": false,
+    "bracketSameLine": false,
+    "bracketSpacing": false,
+    "singleAttributePerLine": true,
+    // "plugins": ["prettier-plugin-tailwindcss"]
+}

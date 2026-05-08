@@ -1,0 +1,31 @@
+{
+  // Formateur par défaut (équivalent clang-format)
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+
+  // ESLint
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+
+  // Confort visuel
+  "editor.inlayHints.enabled": "on",        // comme clangd hints
+  "editor.parameterHints.enabled": true,
+  "editor.suggest.preview": true,
+
+  // Fichiers à ignorer
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/.gradle": true,
+    "**/build": true,
+    "android/.gradle": true
+  },
+
+  // Associations fichiers
+  "files.associations": {
+    "*.jsx": "javascriptreact",
+    "*.tsx": "typescriptreact"
+  }
+}
