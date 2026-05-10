@@ -1,22 +1,29 @@
 {
-  "name": "budget_manager",
-  "version": "1.0.0",
-  "main": "index.ts",
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
-  },
-  "dependencies": {
-    "expo": "~54.0.33",
-    "expo-status-bar": "~3.0.9",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
-  },
-  "devDependencies": {
-    "@types/react": "~19.1.0",
-    "typescript": "~5.9.2"
-  },
-  "private": true
+    "name": "budget_manager",
+    "version": "1.0.0",
+    "main": "index.ts",
+    "scripts": {
+        "start": "expo start",
+        "android": "expo start --android",
+        "ios": "expo start --ios",
+        "web": "expo start --web",
+        "lint": "eslint .",
+        "format": "prettier . --write",
+        "format:check": "prettier . --check"
+    },
+    "dependencies": {
+        "expo": "~54.0.33",
+        "expo-status-bar": "~3.0.9",
+        "react": "19.1.0",
+        "react-native": "0.81.5"
+    },
+    "devDependencies": {
+        "@types/react": "~19.1.0",
+        "typescript": "~5.9.2",
+        "eslint": "^9.16.0",
+        "eslint-config-expo": "^9.2.0",
+        "eslint-config-prettier": "^9.1.0",
+        "prettier": "^3.5.3"
+    },
+    "private": true
 }

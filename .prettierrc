@@ -10,6 +10,5 @@
     "useTabs": false,
     "bracketSameLine": false,
     "bracketSpacing": false,
-    "singleAttributePerLine": true,
-    // "plugins": ["prettier-plugin-tailwindcss"]
+    "singleAttributePerLine": true
 }
